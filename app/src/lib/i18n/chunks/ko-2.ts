@@ -104,7 +104,7 @@ const ko2: TranslationMap = {
   'mnemonic.phraseSaved': '복구 문구가 저장되었습니다',
   'mnemonic.walletReady': '멀티체인 지갑 아이덴티티가 준비되었습니다. 설정으로 돌아갑니다...',
   'mnemonic.writeDownWords': '다음 단어들을 적어두세요',
-  'mnemonic.wordsInOrder': '개의 단어를 순서대로 적어 안전한 곳에 보관하세요. 이 문구는 로컬 암호화 키와 EVM, BTC, Solana, Tron 지갑 아이덴티티를 보호합니다.',
+  'mnemonic.wordsInOrder': '단어를 순서대로 적어 안전한 곳에 보관하세요. 이 문구는 로컬 암호화 키와 EVM, BTC, Solana, Tron 지갑 아이덴티티를 보호합니다.',
   'mnemonic.cannotRecover': '이 문구는 분실 시 복구할 수 없으며 기기에 완전히 로컬로 보관해야 합니다.',
   'mnemonic.copyToClipboard': '클립보드에 복사',
   'mnemonic.alreadyHavePhrase': '이미 복구 문구가 있습니다',
