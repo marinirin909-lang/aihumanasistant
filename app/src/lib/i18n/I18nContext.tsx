@@ -22,6 +22,7 @@ interface I18nContextValue {
 
 const translations: Record<Locale, Record<string, string>> = {
   en,
+  ko,
   'zh-CN': zhCN,
   hi,
   es,
@@ -32,7 +33,6 @@ const translations: Record<Locale, Record<string, string>> = {
   ru,
   id,
   it,
-  ko,
 };
 
 // Locales rendered right-to-left.
