@@ -128,8 +128,8 @@ const SettingsHome = () => {
         },
         {
           id: 'appearance',
-          title: t('settings.appearance'),
-          description: t('settings.appearanceDesc'),
+          title: 'Appearance',
+          description: 'Pick light, dark, or match your system theme',
           icon: (
             <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path
@@ -144,8 +144,8 @@ const SettingsHome = () => {
         },
         {
           id: 'mascot',
-          title: t('settings.mascot'),
-          description: t('settings.mascotDesc'),
+          title: 'Mascot',
+          description: 'Pick the mascot color used across the app',
           icon: (
             <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path

@@ -103,8 +103,7 @@ async function snapshotRuntime(threadId: string): Promise<RuntimeSnapshot> {
 }
 
 describe('Chat harness — orchestrator → subagent flow', () => {
-  before(async function beforeSuite() {
-    this.timeout(90_000);
+  before(async () => {
     await startMockServer();
     await waitForApp();
     await resetApp(USER_ID);
@@ -121,8 +120,7 @@ describe('Chat harness — orchestrator → subagent flow', () => {
     await stopMockServer();
   });
 
-  it('orchestrator delegates to researcher and produces the final canary', async function () {
-    this.timeout(90_000);
+  it('orchestrator delegates to researcher and produces the final canary', async () => {
     await navigateViaHash('/chat');
     await browser.waitUntil(async () => await textExists('Threads'), {
       timeout: 15_000,

@@ -15,8 +15,7 @@ import { startMockServer, stopMockServer } from '../mock-server';
 const USER_ID = 'e2e-skill-socket-reconnect';
 
 describe('Socket reconnect skill sync smoke', () => {
-  before(async function beforeSuite() {
-    this.timeout(90_000);
+  before(async () => {
     await startMockServer();
     await waitForApp();
     await resetApp(USER_ID);
@@ -34,9 +33,7 @@ describe('Socket reconnect skill sync smoke', () => {
     }
 
     const ok =
-      home ||
-      (await textExists('Ask your assistant anything')) ||
-      (await textExists('Ask your assistant'));
+      home || (await textExists('Message OpenHuman')) || (await textExists('Upgrade to Premium'));
     expect(ok).toBeTruthy();
   });
 });
